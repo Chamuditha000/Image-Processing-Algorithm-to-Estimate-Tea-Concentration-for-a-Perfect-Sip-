@@ -1,0 +1,10 @@
+Tea concentration significantly affects its flavor, color, and overall quality.
+Conventional methods such as sensory analysis and chemical testing are time-consuming, subjective, and resource-intensive.
+The Broken Orange Pekoe Fannings (BOPF) grade poses quality control challenges due to its fine particle size and rapid extraction rate.
+The color of brewed tea is strongly correlated with its chemical composition, particularly theaflavins, thearubigins, and flavonoids.
+Deeper infusion colors generally indicate higher quality and richer chemical content.
+Image processing provides an objective and efficient method for quantifying color intensity in tea samples.
+The RGB color model, especially the Red (R) component, is highly sensitive to concentration variations.
+This study applies image processing and linear regression modeling to predict tea concentration based on color intensity.
+The approach offers a scalable, non-invasive, and objective alternative for tea quality assessment.
+It bridges traditional sensory evaluation with modern digital analysis for improved consistency and automation in tea production.
