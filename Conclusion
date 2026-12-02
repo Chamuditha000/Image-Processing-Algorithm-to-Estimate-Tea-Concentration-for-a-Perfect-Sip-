@@ -1,0 +1,3 @@
+This study demonstrates that tea concentration can be effectively estimated using image processing and polynomial regression. 
+The method is non-invasive, cost-effective, and offers quick analysis, with an R² value of 0.91 and an accuracy of 87.5%, making it suitable for quality control applications. 
+Future work will extend the study to various tea varieties and evaluate their performance under different brewing and lighting conditions. 
